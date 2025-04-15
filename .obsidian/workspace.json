@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Language Model, Attention, Transfosrmers and Bioinfo FMs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Language Model, Attention, Transfosrmers and AlphaFold"
+              "title": "Language Model, Attention, Transfosrmers and Bioinfo FMs"
             }
           }
         ]
@@ -88,13 +88,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Language Model, Attention, Transfosrmers and Bioinfo FMs.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Language Model, Attention, Transfosrmers and AlphaFold"
+              "title": "Outline of Language Model, Attention, Transfosrmers and Bioinfo FMs"
             }
           }
         ]
@@ -174,22 +174,20 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "templater-obsidian:Templater": false,
-      "math-indicator-changer:Change math indicator": false
+      "command-palette:Open command palette": false
     }
   },
   "active": "3a6bf5fb7fae3280",
   "lastOpenFiles": [
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154025.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415154025.png",
     "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
     "templates/Article.md",
     "CODE_OF_CONDUCT.md",
     "quartz/README.md",
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415170628.png",
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154545.png",
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415170628.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415154545.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Language Model, Attention, Transfosrmers and Bioinfo FMs.md",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs",
     "quartz/quartz/plugins/transformers/toc.ts",
     "quartz/quartz/plugins/transformers/syntax.ts",
     "quartz/quartz/plugins/transformers/linebreaks.ts",

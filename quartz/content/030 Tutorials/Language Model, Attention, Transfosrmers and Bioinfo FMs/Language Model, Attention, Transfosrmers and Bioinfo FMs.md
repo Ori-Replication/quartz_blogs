@@ -1,5 +1,5 @@
 ---
-title: Language Model, Attention, Transfosrmers and AlphaFold
+title: Language Model, Attention, Transfosrmers and Bioinfo FMs
 publish: true
 tags:
 ---
@@ -179,7 +179,7 @@ ref: [Foundation models in bioinformatics | National Science Review | Oxford Aca
 - CLIP（视觉+语言）
 
 ### Bioinfo FMs
-![[Pasted image 20250415154025.png]]
+![[quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415154025.png]]
 生物信息学中的基础模型的输入可以认为有下面几种：
 - DNA序列
 - RNA序列
@@ -188,7 +188,7 @@ ref: [Foundation models in bioinformatics | National Science Review | Oxford Aca
 - 单细胞组学数据，如转录组等。
 其也可以被归类到语言、视觉、图和多模态 FM 中。比如，序列可以用类似语言的方式标识，结构可以被用图表示，单细胞组学数据。而多模态包括对于多种组学数据的整合与应用。
 
-![[Pasted image 20250415154545.png]]
+![[quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415154545.png]]
 
 ### 蛋白质语言模型
 最经典的工作自然是得了诺贝尔奖的 AlphaFold。其属于蛋白组学相关的基础模型。其训练的时候使用了大量的蛋白质结构数据，输入蛋白序列，最终输出蛋白质的结构。但其主要功能是输出蛋白质结构， 对于蛋白质表征的能力没有那么厉害。而 ESM2 模型是专门用来做蛋白质表征的蛋白质语言模型。其通过类似于 Bert 的训练方式，就是，比如我们拿到一个蛋白质序列，给它遮住一部分，让 AI 去恢复这部分信息来进行预训练，捕捉语义信息。当然，它预训练的task应该挺多的，总之通过多种预训练，ESM2 能够学习到蛋白质的一个很厉害的表征，可能包含其理化性质、功能等等。
@@ -350,7 +350,7 @@ ProteinMPNN 结构 -> 序列
 除了 scRNA-seq 技术，近年来单细胞多组学技术也正在迅猛发展。除了转录组数据，有些技术已经能够同时支持代谢组学等数据的加入。多组学集成能够让我们获得更全面的信息，用于进行下游任务。
 
 近几年，随着单细胞组学技术的发展，空间组学甚至时空组学技术也正在发展。这些单细胞基础模型也可以用于揭示单细胞的空间定位。
-![[Pasted image 20250415170628.png]]
+![[quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and Bioinfo FMs/Pasted image 20250415170628.png]]
 
 |Model|Architecture|Description|
 |---|---|---|
