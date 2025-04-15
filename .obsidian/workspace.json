@@ -1,49 +1,70 @@
 {
   "main": {
-    "id": "b17cd0748680d0bf",
+    "id": "44949879a42d25c8",
     "type": "split",
     "children": [
       {
-        "id": "da8ef27eeb14db47",
+        "id": "a36b1085411cfad9",
         "type": "tabs",
         "children": [
           {
-            "id": "aeb342f6f5cae513",
+            "id": "f7cb51c472528072",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Language Model, Attention, Transfosrmers and AlphaFold"
+            }
+          },
+          {
+            "id": "f235afa643a26cdd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Language Model, Attention, Transfosrmers and AlphaFold"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "e1775d5f83db30a3",
+    "id": "5becb63ed03357ed",
     "type": "split",
     "children": [
       {
-        "id": "5c2f82c820af858b",
+        "id": "cfb45528600d33e3",
         "type": "tabs",
+        "dimension": 70.84398976982096,
         "children": [
           {
-            "id": "4b8c5967bea9ce2f",
+            "id": "1bdbfec0851ec5ce",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabetical",
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
             }
           },
           {
-            "id": "32de26e00c6da0b4",
+            "id": "426a7a76304452c5",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -60,7 +81,7 @@
             }
           },
           {
-            "id": "80df90eefd04f1b8",
+            "id": "592c8efc8d4d03f0",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -70,25 +91,48 @@
             }
           }
         ]
+      },
+      {
+        "id": "910d31cadb674183",
+        "type": "tabs",
+        "dimension": 29.15601023017903,
+        "children": [
+          {
+            "id": "80b31401c411a6e9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Language Model, Attention, Transfosrmers and AlphaFold"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 264
   },
   "right": {
-    "id": "0ba012b1169f757e",
+    "id": "d5d32167c27486e3",
     "type": "split",
     "children": [
       {
-        "id": "4612d0a06caadd1c",
+        "id": "4c52d6d357f46665",
         "type": "tabs",
         "children": [
           {
-            "id": "b633ba52db3fb967",
+            "id": "07339d4554a46c7f",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "content/030 Tutorials/GNN Tutorial/GNN 工程实践.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,46 +142,40 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for GNN 工程实践"
             }
           },
           {
-            "id": "f77993dceb165d8c",
+            "id": "bc3990a929e15a8b",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "content/030 Tutorials/Interpretation of the Curriculum Plan/ShanghaitechCS培养方案解读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from ShanghaitechCS培养方案解读"
             }
           },
           {
-            "id": "3d17b523e1e876c2",
+            "id": "93b21e0fa7faf58c",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "Tags"
             }
-          },
-          {
-            "id": "7b0b36b58f8ca7ce",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {},
-              "icon": "lucide-list",
-              "title": "Outline"
-            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -151,9 +189,58 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "math-indicator-changer:Change math indicator": false
     }
   },
-  "active": "aeb342f6f5cae513",
-  "lastOpenFiles": []
+  "active": "f235afa643a26cdd",
+  "lastOpenFiles": [
+    "quartz/quartz/plugins/transformers/toc.ts",
+    "quartz/quartz/plugins/transformers/syntax.ts",
+    "quartz/quartz/plugins/transformers/linebreaks.ts",
+    "quartz/quartz/plugins/transformers/oxhugofm.ts",
+    "quartz/quartz/plugins/transformers/ofm.ts",
+    "quartz/quartz/plugins/transformers/links.ts",
+    "quartz/quartz/plugins/transformers/latex.ts",
+    "quartz/quartz/plugins/transformers/gfm.ts",
+    "quartz/quartz/plugins/transformers/lastmod.ts",
+    "quartz/quartz/plugins/transformers/index.ts",
+    "quartz/quartz/plugins/transformers/frontmatter.ts",
+    "quartz/quartz/static/og-image.png",
+    "quartz/quartz/static/icon.png",
+    "quartz/docs/tags/plugin.md",
+    "quartz/docs/plugins/TagPage.md",
+    "quartz/docs/plugins/TableOfContents.md",
+    "quartz/docs/plugins/SyntaxHighlighting.md",
+    "quartz/docs/tags/component.md",
+    "quartz/docs/plugins/Static.md",
+    "quartz/docs/plugins/RemoveDrafts.md",
+    "quartz/docs/plugins/OxHugoFlavoredMarkdown.md",
+    "quartz/docs/plugins/Latex.md",
+    "quartz/docs/plugins/ObsidianFlavoredMarkdown.md",
+    "quartz/docs/plugins/NotFoundPage.md",
+    "quartz/docs/plugins/index.md",
+    "quartz/docs/plugins/HardLineBreaks.md",
+    "quartz/docs/plugins/GitHubFlavoredMarkdown.md",
+    "quartz/docs/plugins/Frontmatter.md",
+    "quartz/docs/plugins/ExplicitPublish.md",
+    "quartz/docs/plugins/FolderPage.md",
+    "quartz/docs/plugins/Description.md",
+    "quartz/docs/plugins/CrawlLinks.md",
+    "quartz/docs/plugins/CreatedModifiedDate.md",
+    "quartz/docs/plugins/ContentIndex.md",
+    "quartz/docs/plugins/ContentPage.md",
+    "quartz/docs/plugins/ComponentResources.md",
+    "quartz/docs/plugins/CNAME.md",
+    "quartz/docs/plugins/AliasRedirects.md",
+    "quartz/docs/images/quartz transform pipeline.png",
+    "quartz/docs/images/quartz layout.png",
+    "quartz/docs/images/github-init-repo-options.png",
+    "quartz/docs/images/giscus-results.png",
+    "quartz/docs/images/giscus-repo.png",
+    "quartz/docs/images/github-quick-setup.png",
+    "quartz/docs/images/giscus-discussion.png",
+    "quartz/docs/images/giscus-example.png"
+  ]
 }
