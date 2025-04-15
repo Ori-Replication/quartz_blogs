@@ -196,6 +196,11 @@
   },
   "active": "f235afa643a26cdd",
   "lastOpenFiles": [
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415170628.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154545.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154025.png",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold",
     "quartz/quartz/plugins/transformers/toc.ts",
     "quartz/quartz/plugins/transformers/syntax.ts",
     "quartz/quartz/plugins/transformers/linebreaks.ts",
@@ -205,8 +210,6 @@
     "quartz/quartz/plugins/transformers/latex.ts",
     "quartz/quartz/plugins/transformers/gfm.ts",
     "quartz/quartz/plugins/transformers/lastmod.ts",
-    "quartz/quartz/plugins/transformers/index.ts",
-    "quartz/quartz/plugins/transformers/frontmatter.ts",
     "quartz/quartz/static/og-image.png",
     "quartz/quartz/static/icon.png",
     "quartz/docs/tags/plugin.md",
@@ -233,14 +236,11 @@
     "quartz/docs/plugins/ContentPage.md",
     "quartz/docs/plugins/ComponentResources.md",
     "quartz/docs/plugins/CNAME.md",
-    "quartz/docs/plugins/AliasRedirects.md",
     "quartz/docs/images/quartz transform pipeline.png",
     "quartz/docs/images/quartz layout.png",
     "quartz/docs/images/github-init-repo-options.png",
     "quartz/docs/images/giscus-results.png",
     "quartz/docs/images/giscus-repo.png",
-    "quartz/docs/images/github-quick-setup.png",
-    "quartz/docs/images/giscus-discussion.png",
-    "quartz/docs/images/giscus-example.png"
+    "quartz/docs/images/github-quick-setup.png"
   ]
 }
