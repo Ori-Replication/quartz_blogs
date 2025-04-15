@@ -111,11 +111,12 @@ $$
 
 - $W^{(t)}$：可学习的线性变换矩阵（与 GCN 类似）。  
 - $\alpha_{vu}^{(t)}$：**注意力权重**，表示节点 $u$ 对节点 $v$ 的重要性，计算方式为：
-  $$
-  \alpha_{vu}^{(t)} = \text{softmax}_u \left( \text{LeakyReLU} \left( a^T [W^{(t)} h_v^{(t-1)} \| W^{(t)} h_u^{(t-1)}] \right) \right)
+
+$$
+\alpha_{vu}^{(t)} = \text{softmax}_u \left( \text{LeakyReLU} \left( a^T [W^{(t)} h_v^{(t-1)} \| W^{(t)} h_u^{(t-1)}] \right) \right)
 $$
 
- $a$：可学习的注意力向量。  
+$a$：可学习的注意力向量。  
  $\|$：向量拼接操作。  
  **softmax_u**：
  对节点 $v$ 的所有邻居 $u$ 归一化，使得 
