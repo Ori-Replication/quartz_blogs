@@ -109,21 +109,22 @@ $$
 M_t(h_v, h_u, e_{uv}) = \alpha_{vu}^{(t)} \cdot h_u^{(t-1)} W^{(t)}
 $$
 
-- $W^{(t)}$：可学习的线性变换矩阵（与 GCN 类似）。  
-- $\alpha_{vu}^{(t)}$：**注意力权重**，表示节点 $u$ 对节点 $v$ 的重要性，计算方式为：
+$W^{(t)}$：可学习的线性变换矩阵（与 GCN 类似）。  
+$\alpha_{vu}^{(t)}$：**注意力权重**，表示节点 $u$ 对节点 $v$ 的重要性，计算方式为：
 
 $$
 \alpha_{vu}^{(t)} = \text{softmax}_u \left( \text{LeakyReLU} \left( a^T [W^{(t)} h_v^{(t-1)} \| W^{(t)} h_u^{(t-1)}] \right) \right)
 $$
 
 $a$：可学习的注意力向量。  
- $\|$：向量拼接操作。  
+$\|$：向量拼接操作。  
  **softmax_u**：
  对节点 $v$ 的所有邻居 $u$ 归一化，使得 
  $\sum_{u \in N(v)} \alpha_{vu}^{(t)} = 1$。
 
 ##### **(2) 聚合函数（Aggregation）**
 GAT 的聚合是对加权消息求和：
+
 $$
 m_v^{(t)} = \sum_{u \in N(v)} \alpha_{vu}^{(t)} \cdot W^{(t)} h_u^{(t-1)}
 $$
