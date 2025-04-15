@@ -4,30 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "a36b1085411cfad9",
+        "id": "4509b4c801181ea2",
         "type": "tabs",
         "children": [
           {
-            "id": "f7cb51c472528072",
+            "id": "3a6bf5fb7fae3280",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Language Model, Attention, Transfosrmers and AlphaFold"
-            }
-          },
-          {
-            "id": "f235afa643a26cdd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
                 "mode": "source",
                 "source": false
               },
@@ -35,8 +21,7 @@
               "title": "Language Model, Attention, Transfosrmers and AlphaFold"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -103,7 +88,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+                "file": "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -194,11 +179,15 @@
       "math-indicator-changer:Change math indicator": false
     }
   },
-  "active": "f235afa643a26cdd",
+  "active": "3a6bf5fb7fae3280",
   "lastOpenFiles": [
+    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154025.png",
+    "content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
+    "templates/Article.md",
+    "CODE_OF_CONDUCT.md",
+    "quartz/README.md",
     "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415170628.png",
     "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154545.png",
-    "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Pasted image 20250415154025.png",
     "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold/Language Model, Attention, Transfosrmers and AlphaFold.md",
     "quartz/content/030 Tutorials/Language Model, Attention, Transfosrmers and AlphaFold",
     "quartz/quartz/plugins/transformers/toc.ts",
@@ -232,15 +221,10 @@
     "quartz/docs/plugins/Description.md",
     "quartz/docs/plugins/CrawlLinks.md",
     "quartz/docs/plugins/CreatedModifiedDate.md",
-    "quartz/docs/plugins/ContentIndex.md",
-    "quartz/docs/plugins/ContentPage.md",
-    "quartz/docs/plugins/ComponentResources.md",
-    "quartz/docs/plugins/CNAME.md",
     "quartz/docs/images/quartz transform pipeline.png",
     "quartz/docs/images/quartz layout.png",
     "quartz/docs/images/github-init-repo-options.png",
     "quartz/docs/images/giscus-results.png",
-    "quartz/docs/images/giscus-repo.png",
-    "quartz/docs/images/github-quick-setup.png"
+    "quartz/docs/images/giscus-repo.png"
   ]
 }
